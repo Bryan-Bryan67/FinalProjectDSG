@@ -5,8 +5,6 @@
 -- Standard    : VHDL-93
 -- Description : Pure-VHDL top-level wrapper connecting directly to Zybo Z7-10
 --               pins (constraints/zybo_bomb.xdc with create_clock uncommented).
---               Use this entity for pure-RTL synthesis without Block Design,
---               OR use vivado/build_bd.tcl for the Module 7 Block Design flow.
 --------------------------------------------------------------------------------
 library ieee;
 use ieee.std_logic_1164.all;
